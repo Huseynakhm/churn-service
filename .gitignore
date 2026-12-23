@@ -8,3 +8,19 @@ wheels/
 
 # Virtual environments
 .venv
+
+data/*
+!data/*.dvc
+!data/.gitignore
+model/
+mlflow.db
+model-docker/
+mlruns/
+drift.html
+*.tar.gz
+request.json
+answer.json
+.terraform/
+*.tfstate*
+*.tfvars
+plan.bin
